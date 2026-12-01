@@ -1,10 +1,6 @@
+[![arckhe-docker-openclaw-ollama — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-docker-openclaw-ollama/)
+
 # Docker OpenClaw + Ollama
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
-
 
 Setup Docker para rodar OpenClaw com Ollama (LLM local) em VPS.
 
@@ -133,10 +129,3 @@ docker stats
 - [OpenClaw](https://github.com/openclaw/openclaw)
 - [Ollama](https://ollama.ai)
 - [Documentacao OpenClaw](https://docs.openclaw.ai)
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
