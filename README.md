@@ -1,4 +1,4 @@
-[![arckhe-docker-openclaw-ollama — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-docker-openclaw-ollama/)
+[![arckhe-docker-openclaw-ollama — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-docker-openclaw-ollama/guia/)
 
 # Docker OpenClaw + Ollama
 
